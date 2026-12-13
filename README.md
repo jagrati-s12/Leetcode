@@ -20,6 +20,7 @@
 | [0219-contains-duplicate-ii](https://github.com/jagrati-s12/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0594-longest-harmonious-subsequence](https://github.com/jagrati-s12/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0746-min-cost-climbing-stairs](https://github.com/jagrati-s12/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
+| [0804-unique-morse-code-words](https://github.com/jagrati-s12/Leetcode/tree/master/0804-unique-morse-code-words) |
 | [1710-maximum-units-on-a-truck](https://github.com/jagrati-s12/Leetcode/tree/master/1710-maximum-units-on-a-truck) |
 | [1872-stone-game-viii](https://github.com/jagrati-s12/Leetcode/tree/master/1872-stone-game-viii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/jagrati-s12/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -37,6 +38,7 @@
 | [0219-contains-duplicate-ii](https://github.com/jagrati-s12/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/jagrati-s12/Leetcode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0594-longest-harmonious-subsequence](https://github.com/jagrati-s12/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
+| [0804-unique-morse-code-words](https://github.com/jagrati-s12/Leetcode/tree/master/0804-unique-morse-code-words) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/jagrati-s12/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Backtracking
 |  |
@@ -102,6 +104,7 @@
 | [0187-repeated-dna-sequences](https://github.com/jagrati-s12/Leetcode/tree/master/0187-repeated-dna-sequences) |
 | [0392-is-subsequence](https://github.com/jagrati-s12/Leetcode/tree/master/0392-is-subsequence) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/jagrati-s12/Leetcode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+| [0804-unique-morse-code-words](https://github.com/jagrati-s12/Leetcode/tree/master/0804-unique-morse-code-words) |
 | [1927-sum-game](https://github.com/jagrati-s12/Leetcode/tree/master/1927-sum-game) |
 ## Stack
 |  |
