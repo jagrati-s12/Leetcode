@@ -20,6 +20,7 @@
 | [0219-contains-duplicate-ii](https://github.com/jagrati-s12/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0594-longest-harmonious-subsequence](https://github.com/jagrati-s12/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0746-min-cost-climbing-stairs](https://github.com/jagrati-s12/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
+| [0766-toeplitz-matrix](https://github.com/jagrati-s12/Leetcode/tree/master/0766-toeplitz-matrix) |
 | [0804-unique-morse-code-words](https://github.com/jagrati-s12/Leetcode/tree/master/0804-unique-morse-code-words) |
 | [1710-maximum-units-on-a-truck](https://github.com/jagrati-s12/Leetcode/tree/master/1710-maximum-units-on-a-truck) |
 | [1872-stone-game-viii](https://github.com/jagrati-s12/Leetcode/tree/master/1872-stone-game-viii) |
@@ -114,6 +115,7 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/jagrati-s12/Leetcode/tree/master/0037-sudoku-solver) |
+| [0766-toeplitz-matrix](https://github.com/jagrati-s12/Leetcode/tree/master/0766-toeplitz-matrix) |
 ## Dynamic Programming
 |  |
 | ------- |
