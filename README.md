@@ -8,6 +8,7 @@
 | [0016-3sum-closest](https://github.com/jagrati-s12/Leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/jagrati-s12/Leetcode/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/jagrati-s12/Leetcode/tree/master/0031-next-permutation) |
+| [0036-valid-sudoku](https://github.com/jagrati-s12/Leetcode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/jagrati-s12/Leetcode/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/jagrati-s12/Leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/jagrati-s12/Leetcode/tree/master/0040-combination-sum-ii) |
@@ -34,6 +35,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/jagrati-s12/Leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/jagrati-s12/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0036-valid-sudoku](https://github.com/jagrati-s12/Leetcode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/jagrati-s12/Leetcode/tree/master/0037-sudoku-solver) |
 | [0187-repeated-dna-sequences](https://github.com/jagrati-s12/Leetcode/tree/master/0187-repeated-dna-sequences) |
 | [0219-contains-duplicate-ii](https://github.com/jagrati-s12/Leetcode/tree/master/0219-contains-duplicate-ii) |
@@ -114,6 +116,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/jagrati-s12/Leetcode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/jagrati-s12/Leetcode/tree/master/0037-sudoku-solver) |
 | [0766-toeplitz-matrix](https://github.com/jagrati-s12/Leetcode/tree/master/0766-toeplitz-matrix) |
 ## Dynamic Programming
